@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-inter: var(--font-inter);
+  --font-handwriting: var(--font-dancing-script);
+  
+  --color-rose-50: #fff1f2;
+  --color-rose-100: #ffe4e6;
+  --color-rose-200: #fecdd3;
+  --color-rose-300: #fda4af;
+  --color-rose-400: #fb7185;
+  --color-rose-500: #f43f5e;
+  
+  --color-slate-800: #1e293b;
+  --color-slate-600: #475569;
+}
+
+body {
+  font-family: var(--font-inter), sans-serif;
+  background-color: var(--color-rose-50);
+  color: var(--color-slate-800);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-handwriting), cursive;
+}
