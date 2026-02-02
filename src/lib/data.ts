@@ -6,13 +6,13 @@ export interface TimelineEvent {
     imageUrl: string;
 }
 
-export const START_DATE = new Date('2023-02-14T00:00:00'); // Saint Valentin 2023
+export const START_DATE = new Date('2023-02-03T00:00:00'); // 3 Février 2023
 
 export const timelineEvents: TimelineEvent[] = [
     {
         id: '1',
         title: 'Notre Première Rencontre',
-        date: '14 Février 2023',
+        date: '03 Février 2023',
         description: "Le moment où nos regards se sont croisés pour la première fois. Un café, des rires, et le début d'une belle histoire.",
         imageUrl: '/images/359A7754-6C30-4BD4-AFBB-623C4365AD0A_1_105_c.jpeg',
     },
